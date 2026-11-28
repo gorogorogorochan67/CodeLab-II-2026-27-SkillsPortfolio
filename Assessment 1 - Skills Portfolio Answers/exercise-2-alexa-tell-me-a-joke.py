@@ -91,8 +91,7 @@ class JokeApp:
     def show_punchline(self):
         if self.current is not None:
             self.punchLabel.config(text=self.current[1])
-    
-    def show_punchline(self):
+
         if self.current is None:
             return
         self.punchLabel.config(text=self.current[1])
